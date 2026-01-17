@@ -8,10 +8,10 @@ import "./App.css";
 
 // Popup definitions
 const popups = [
-  { key: 'about', label: 'About', content: <div><h2>About</h2><p>This is the About popup window.</p></div> },
-  { key: 'links', label: 'Links', content: <div><h2>Links</h2><ul><li><a href="https://github.com/NotStonee" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul></div> },
-  { key: 'work', label: 'Work', content: <div><h2>Work</h2><p>Showcase your work here.</p></div> },
-  { key: 'contact', label: 'Contact', content: <div><h2>Contact</h2><p>Email: <a href="mailto:your@email.com">your@email.com</a></p></div> },
+  { key: 'about', label: 'about', content: <div><h2>NotStonee</h2><p>Software Engineering student</p></div> },
+  { key: 'links', label: 'links', content: <div><div><a  href="https://github.com/NotStonee" target="_blank" rel="noopener noreferrer"><img src="https://notstonee.com/ron.jpg" width="100px" height="100px" alt="github"/></a><p className="center">github</p></div></div> },
+  { key: 'work', label: 'work', content: <div><h2>Projects</h2><p>Not currently accepting work requests<br/>DEVELOPMENT TOOLS</p></div> },
+  { key: 'contact', label: 'contact', content: <div><h2>yayy mail!</h2><p>email me at: <a href="mailto:hi@notstonee.com">hi@notstonee.com</a></p></div> },
 ];
 
 
